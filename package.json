@@ -1,0 +1,20 @@
+{
+  "name": "antonelhaddad-portfolio",
+  "version": "1.0.0",
+  "description": "Anton El Haddad - Social Media Portfolio",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML project - no build required'",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "social-media"
+  ],
+  "author": "Anton El Haddad",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
